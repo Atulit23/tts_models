@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+git push -u origin main#!/usr/bin/env bash
 # Launch the emotional TTS eval dashboard (Streamlit).
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
