@@ -1,0 +1,28 @@
+Emotional Hindi TTS Evaluation — Results Summary (Judge v3, strict)
+========================================================================
+Generated: 2026-05-14 15:32 UTC
+
+220 clips · 4 models · 11 emotions · male voices · Gemini 3.1 Pro judge
+
+OVERALL RANKING
+----------------------------------------
+  1. Gemini 3.1 Flash TTS (Preview) (gemini-3.1-flash-tts-preview) — 4.54
+  2. ElevenLabs v3 (eleven_v3) — 3.99
+  3. ElevenLabs Multilingual v2 (eleven_multilingual_v2) — 3.35
+  4. Inworld Realtime TTS-2 (inworld-tts-2) — 3.28
+
+WINNER PER EMOTION
+----------------------------------------
+  affectionate   → Gemini 3.1 Flash TTS (Preview) (gemini-3.1-flash-tts-preview)  (4.28)
+  angry          → Gemini 3.1 Flash TTS (Preview) (gemini-3.1-flash-tts-preview)  (4.59)
+  calm           → ElevenLabs v3 (eleven_v3)  (4.14)
+  disgusted      → Gemini 3.1 Flash TTS (Preview) (gemini-3.1-flash-tts-preview)  (4.76)
+  excited        → Gemini 3.1 Flash TTS (Preview) (gemini-3.1-flash-tts-preview)  (4.52)
+  fear           → Gemini 3.1 Flash TTS (Preview) (gemini-3.1-flash-tts-preview)  (4.52)
+  happy          → Gemini 3.1 Flash TTS (Preview) (gemini-3.1-flash-tts-preview)  (4.51)
+  neutral        → ElevenLabs v3 (eleven_v3)  (4.40)
+  sad            → Gemini 3.1 Flash TTS (Preview) (gemini-3.1-flash-tts-preview)  (4.81)
+  sarcastic      → Gemini 3.1 Flash TTS (Preview) (gemini-3.1-flash-tts-preview)  (4.84)
+  surprised      → Gemini 3.1 Flash TTS (Preview) (gemini-3.1-flash-tts-preview)  (4.52)
+
+FILES: results/ scores · audio/ WAVs · unzip fully before playback

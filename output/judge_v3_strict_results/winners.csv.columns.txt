@@ -1,0 +1,10 @@
+Column definitions for winners.csv
+=====================================
+
+emotion — target emotion category
+winning_model_id — API model id (same as audio/ folder name)
+mean_composite — weighted overall score 1–5 (accuracy 40%, naturalness 25%, prosody 20%, pacing 15%)
+std_composite — spread across the 5 clips for that emotion
+reject_all — always False in this run
+mean_policy_pass_rate — avg share of emotion/words/naturalness checks passed
+

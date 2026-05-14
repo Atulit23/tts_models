@@ -1,0 +1,10 @@
+Column definitions for summary_by_model_emotion.csv
+==========================================================
+
+model_id — API model identifier
+emotion — emotion category
+n_clips — clips judged (5 per model per emotion)
+mean_composite — average overall score
+std_composite — score spread
+mean_policy_pass_rate — quality check pass rate 0–1
+

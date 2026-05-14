@@ -1,0 +1,12 @@
+emotion,winning_model_id,mean_composite,std_composite,reject_all,mean_policy_pass_rate,production_ready_rate
+affectionate,gemini-3.1-flash-tts-preview,4.279999999999999,0.3919183588453085,False,1.0,1.0
+angry,gemini-3.1-flash-tts-preview,4.589999999999999,0.11135528725660031,False,1.0,1.0
+calm,eleven_v3,4.14,0.29223278392404917,False,1.0,1.0
+disgusted,gemini-3.1-flash-tts-preview,4.76,0.2939387691339812,False,1.0,1.0
+excited,gemini-3.1-flash-tts-preview,4.5200000000000005,0.3249615361854383,False,1.0,1.0
+fear,gemini-3.1-flash-tts-preview,4.5200000000000005,0.23999999999999985,False,1.0,1.0
+happy,gemini-3.1-flash-tts-preview,4.51,0.3411744421846396,False,1.0,1.0
+neutral,eleven_v3,4.4,,False,1.0,1.0
+sad,gemini-3.1-flash-tts-preview,4.8100000000000005,0.17146428199482253,False,1.0,1.0
+sarcastic,gemini-3.1-flash-tts-preview,4.84,0.19595917942265442,False,1.0,1.0
+surprised,gemini-3.1-flash-tts-preview,4.5200000000000005,0.4489988864128729,False,1.0,1.0

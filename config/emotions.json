@@ -1,0 +1,178 @@
+[
+  {
+    "id": 1,
+    "slug": "neutral",
+    "hindi": "तटस्थ",
+    "hinglish": "Tatastha",
+    "english": "Neutral",
+    "prompts": {
+      "descriptive_en": "speak in a completely neutral, flat, instructional tone with no emotional coloring",
+      "gemini_direction": "Say the following in Hindi in a flat, neutral, instructional tone",
+      "gemini_tags": "",
+      "minimax_emotion": null,
+      "eleven_v3_tag": null,
+      "eleven_v2_prefix": "",
+      "inworld_delivery_mode": "STABLE"
+    }
+  },
+  {
+    "id": 2,
+    "slug": "angry",
+    "hindi": "गुस्सा",
+    "hinglish": "Gussa",
+    "english": "Angry",
+    "prompts": {
+      "descriptive_en": "speak in a very angry, harsh, confrontational tone",
+      "gemini_direction": "Say the following in Hindi in a very angry, harsh, confrontational tone",
+      "gemini_tags": "[angry] [intense]",
+      "minimax_emotion": "angry",
+      "eleven_v3_tag": "[angry]",
+      "eleven_v2_prefix": "(speak angrily and harshly) ",
+      "inworld_delivery_mode": "CREATIVE"
+    }
+  },
+  {
+    "id": 3,
+    "slug": "sad",
+    "hindi": "उदासी",
+    "hinglish": "Udaasi",
+    "english": "Sad",
+    "prompts": {
+      "descriptive_en": "speak in a deeply sad, sorrowful, melancholic tone",
+      "gemini_direction": "Say the following in Hindi in a deeply sad, sorrowful, melancholic tone",
+      "gemini_tags": "[sad] [soft]",
+      "minimax_emotion": "sad",
+      "eleven_v3_tag": "[sad]",
+      "eleven_v2_prefix": "(speak sadly with grief) ",
+      "inworld_delivery_mode": "CREATIVE"
+    }
+  },
+  {
+    "id": 4,
+    "slug": "happy",
+    "hindi": "खुशी",
+    "hinglish": "Khushi",
+    "english": "Happy",
+    "prompts": {
+      "descriptive_en": "speak in a warm, cheerful, genuinely happy tone",
+      "gemini_direction": "Say the following in Hindi in a warm, cheerful, happy tone",
+      "gemini_tags": "[happy] [bright]",
+      "minimax_emotion": "happy",
+      "eleven_v3_tag": "[happily]",
+      "eleven_v2_prefix": "(speak happily and warmly) ",
+      "inworld_delivery_mode": "CREATIVE"
+    }
+  },
+  {
+    "id": 5,
+    "slug": "fear",
+    "hindi": "डर",
+    "hinglish": "Dar",
+    "english": "Fear",
+    "prompts": {
+      "descriptive_en": "speak in a fearful, anxious, tense tone with noticeable fear",
+      "gemini_direction": "Say the following in Hindi in a fearful, anxious, tense tone",
+      "gemini_tags": "[fearful] [tense]",
+      "minimax_emotion": "fearful",
+      "eleven_v3_tag": "[fearful]",
+      "eleven_v2_prefix": "(speak fearfully with anxiety) ",
+      "inworld_delivery_mode": "CREATIVE"
+    }
+  },
+  {
+    "id": 6,
+    "slug": "excited",
+    "hindi": "उत्तेजना",
+    "hinglish": "Uttejana",
+    "english": "Excited",
+    "prompts": {
+      "descriptive_en": "speak in a highly excited, enthusiastic, energetic tone",
+      "gemini_direction": "Say the following in Hindi with high excitement and energetic enthusiasm",
+      "gemini_tags": "[excited] [fast]",
+      "minimax_emotion": "happy",
+      "eleven_v3_tag": "[excited]",
+      "eleven_v2_prefix": "(speak with high excitement and energy) ",
+      "inworld_delivery_mode": "CREATIVE"
+    }
+  },
+  {
+    "id": 7,
+    "slug": "sarcastic",
+    "hindi": "व्यंग्य",
+    "hinglish": "Vyangya",
+    "english": "Sarcastic",
+    "prompts": {
+      "descriptive_en": "speak in a dry, ironic, sarcastic tone with mocking undertones",
+      "gemini_direction": "Say the following in Hindi in a dry, ironic, sarcastic tone",
+      "gemini_tags": "[sarcastic] [dry]",
+      "minimax_emotion": null,
+      "eleven_v3_tag": "[sarcastic]",
+      "eleven_v2_prefix": "(speak sarcastically with dry irony) ",
+      "inworld_delivery_mode": "CREATIVE"
+    }
+  },
+  {
+    "id": 8,
+    "slug": "affectionate",
+    "hindi": "स्नेह",
+    "hinglish": "Sneha",
+    "english": "Affectionate",
+    "prompts": {
+      "descriptive_en": "speak in a gentle, caring, affectionate, loving tone",
+      "gemini_direction": "Say the following in Hindi in a gentle, caring, affectionate tone",
+      "gemini_tags": "[warm] [gentle]",
+      "minimax_emotion": "happy",
+      "eleven_v3_tag": "[warmly]",
+      "eleven_v2_prefix": "(speak affectionately with gentle warmth) ",
+      "inworld_delivery_mode": "CREATIVE"
+    }
+  },
+  {
+    "id": 9,
+    "slug": "calm",
+    "hindi": "शांत",
+    "hinglish": "Shaant",
+    "english": "Calm",
+    "prompts": {
+      "descriptive_en": "speak in a calm, soothing, steady, meditative tone",
+      "gemini_direction": "Say the following in Hindi in a calm, soothing, steady tone",
+      "gemini_tags": "[calm] [slow]",
+      "minimax_emotion": "calm",
+      "eleven_v3_tag": "[calm]",
+      "eleven_v2_prefix": "(speak calmly and soothingly) ",
+      "inworld_delivery_mode": "BALANCED"
+    }
+  },
+  {
+    "id": 10,
+    "slug": "disgusted",
+    "hindi": "घृणा",
+    "hinglish": "Ghrina",
+    "english": "Disgusted",
+    "prompts": {
+      "descriptive_en": "speak in a disgusted, revolted, repulsed tone",
+      "gemini_direction": "Say the following in Hindi in a disgusted, revolted tone",
+      "gemini_tags": "[disgusted] [repulsed]",
+      "minimax_emotion": "disgusted",
+      "eleven_v3_tag": "[disgusted]",
+      "eleven_v2_prefix": "(speak with disgust and revulsion) ",
+      "inworld_delivery_mode": "CREATIVE"
+    }
+  },
+  {
+    "id": 11,
+    "slug": "surprised",
+    "hindi": "हैरानी",
+    "hinglish": "Hairani",
+    "english": "Surprised",
+    "prompts": {
+      "descriptive_en": "speak in a surprised, shocked, astonished tone",
+      "gemini_direction": "Say the following in Hindi in a surprised, shocked, astonished tone",
+      "gemini_tags": "[surprised] [gasp]",
+      "minimax_emotion": "surprised",
+      "eleven_v3_tag": "[surprised]",
+      "eleven_v2_prefix": "(speak with surprise and shock) ",
+      "inworld_delivery_mode": "CREATIVE"
+    }
+  }
+]
